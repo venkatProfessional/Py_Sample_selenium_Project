@@ -1,0 +1,88 @@
+⚠️ Debug bar not found or already removed.
+✅ Successfully entered text: 'admin@gmail.com' in element located by ('name', 'email')
+✅ Successfully entered text: 'Welcome@l1' in element located by ('name', 'passwords')
+✅ Element clicked successfully: ('xpath', "//div[@data-i18n='Assets']")
+✅ Element clicked successfully: ('xpath', "//div[@data-i18n='All Assets']")
+Implementing all assets form filling
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='Add Asset']")
+✅ Successfully entered text: 'Dell XPS 13' in element located by ('xpath', "//input[@name='name']")
+✅ Selected by text: 'Laptop'
+✅ Successfully entered text: '5' in element located by ('xpath', "//input[@name='qty']")
+⚠️ Option 'available' not found, falling back to index if provided...
+✅ Selected by index: 2
+✅ Selected by text: 'Yes'
+✅ Successfully entered text: 'Dell' in element located by ('xpath', "//input[@name='brand']")
+✅ Successfully entered text: 'XPS 13 9310' in element located by ('xpath', "//input[@name='model']")
+[🔍] Raw input value: 13-08-2025
+[✅] Parsed datetime object: 2025-08-13 00:00:00
+[📤] Final date to send: 13-08-2025
+[✅] Date entered successfully.
+[DEBUG] After typing, field value is: 2025-08-13
+✅ Successfully entered text: '120000' in element located by ('xpath', "//input[@name='cost']")
+✅ Successfully entered text: 'High-performance developer laptop' in element located by ('xpath', "//textarea[@name='description']")
+✅ Selected by text: 'Good'
+✅ Successfully entered text: 'Chennai HQ' in element located by ('xpath', "//input[@name='location']")
+✅ Successfully entered text: '24' in element located by ('xpath', "//input[@name='warranty_period']")
+[🔍] Raw input value: 13-12-2025
+[✅] Parsed datetime object: 2025-12-13 00:00:00
+[📤] Final date to send: 13-12-2025
+[✅] Date entered successfully.
+[DEBUG] After typing, field value is: 2025-12-13
+✅ Successfully entered text: 'Dell India' in element located by ('xpath', "//input[@name='supplier']")
+✅ Successfully entered text: 'DXPS9310-1023' in element located by ('xpath', "//input[@name='serial_number']")
+📤 Uploading file: C:\Users\Raja\PycharmProjects\Py_se_Hr_project_structure\data\Sample_images\S.png
+✅ File upload triggered successfully.
+✅ Element clicked successfully: ('xpath', "//button[normalize-space()='Save']")
+✅ Flash message captured: 'Asset added successfully.'
+Editing all assets form filling
+✅ Element clicked successfully: ('xpath', '//tbody/tr[1]/td[7]/a[1]/i[1]')
+✅ Successfully entered text: 'Dell XPS 13 - Updated' in element located by ('xpath', "//input[@name='name']")
+✅ Selected by text: 'Laptop'
+✅ Successfully entered text: '10' in element located by ('xpath', "//input[@name='qty']")
+⚠️ Option 'available' not found, falling back to index if provided...
+✅ Selected by index: 2
+✅ Selected by text: 'Yes'
+✅ Successfully entered text: 'Dell' in element located by ('xpath', "//input[@name='brand']")
+✅ Successfully entered text: 'XPS 13 9310 - 2025 Edition' in element located by ('xpath', "//input[@name='model']")
+[🔍] Raw input value: 15-09-2025
+[✅] Parsed datetime object: 2025-09-15 00:00:00
+[📤] Final date to send: 15-09-2025
+[✅] Date entered successfully.
+[DEBUG] After typing, field value is: 2025-09-15
+✅ Successfully entered text: '125000' in element located by ('xpath', "//input[@name='cost']")
+✅ Successfully entered text: 'Updated high-performance developer laptop' in element located by ('xpath', "//textarea[@name='description']")
+✅ Selected by text: 'Good'
+✅ Successfully entered text: 'Chennai HQ - Updated' in element located by ('xpath', "//input[@name='location']")
+✅ Successfully entered text: '36' in element located by ('xpath', "//input[@name='warranty_period']")
+[🔍] Raw input value: 15-12-2026
+[✅] Parsed datetime object: 2026-12-15 00:00:00
+[📤] Final date to send: 15-12-2026
+[✅] Date entered successfully.
+[DEBUG] After typing, field value is: 2026-12-15
+✅ Successfully entered text: 'Dell India - Updated' in element located by ('xpath', "//input[@name='supplier']")
+✅ Successfully entered text: 'DXPS9310-1024' in element located by ('xpath', "//input[@name='serial_number']")
+📤 Uploading file: C:\Users\Raja\PycharmProjects\Py_se_Hr_project_structure\data\Sample_images\S.png
+✅ File upload triggered successfully.
+✅ Element clicked successfully: ('xpath', "//button[normalize-space()='Save']")
+✅ Flash message captured: 'Asset updated successfully.'
+implementing Asset delete & restore
+✅ Element clicked successfully: ('xpath', '//tbody/tr[1]/td[7]/form[1]/button[1]')
+⏳ Waiting for alert to be present...
+✅ Alert found.
+🔘 Accepting the alert...
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='View Deleted Assets']")
+✅ Element clicked successfully: ('xpath', "//button[normalize-space()='Restore']")
+✅ Flash message captured: 'Asset restored successfully.'
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='Back']")
+implementing Asset permanent delete
+✅ Element clicked successfully: ('xpath', '//tbody/tr[1]/td[7]/form[1]/button[1]')
+⏳ Waiting for alert to be present...
+✅ Alert found.
+🔘 Accepting the alert...
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='View Deleted Assets']")
+✅ Element clicked successfully: ('xpath', "//button[normalize-space()='Delete Forever']")
+⏳ Waiting for alert to be present...
+✅ Alert found.
+🔘 Accepting the alert...
+✅ Flash message captured: 'Asset permanently deleted.'
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='Back']")

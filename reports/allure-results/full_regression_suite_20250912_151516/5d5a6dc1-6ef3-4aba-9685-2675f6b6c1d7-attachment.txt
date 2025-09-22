@@ -1,0 +1,49 @@
+✅ Element clicked successfully: ('xpath', "//div[@data-i18n='Assets']")
+navigating to asset repair page
+✅ Element clicked successfully: ('xpath', "//div[@data-i18n='Assets Repairs']")
+Creating new asset repair record
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='Create']")
+✅ Selected by text: 'Dell XPS 13'
+✅ Selected by text: 'Kalaiyarasan'
+✅ Successfully entered text: 'Initial repair request' in element located by ('xpath', "//textarea[@name='description']")
+📤 Uploading file: C:\Users\Raja\PycharmProjects\Py_se_Hr_project_structure\data\Sample_images\S.png
+✅ File upload triggered successfully.
+✅ Selected by text: 'Pending Repair'
+✅ Element clicked successfully: ('xpath', "//button[@type='submit']")
+✅ Flash message captured: 'Asset repair record added successfully.'
+Editing asset repair record
+✅ Element clicked successfully: ('xpath', '//tbody/tr[1]/td[7]/a[1]/i[1]')
+✅ Selected by text: 'Dell XPS 13'
+⚠️ Option 'Raja' not found, falling back to index if provided...
+✅ Selected by index: 2
+✅ Successfully entered text: 'Updated repair description' in element located by ('xpath', "//textarea[@name='description']")
+📤 Uploading file: C:\Users\Raja\PycharmProjects\Py_se_Hr_project_structure\data\Sample_images\S.png
+✅ File upload triggered successfully.
+⚠️ Option 'Under Repair' not found, falling back to index if provided...
+✅ Selected by index: 2
+✅ Element clicked successfully: ('xpath', "//button[@type='submit']")
+✅ Flash message captured: 'Asset repair request updated successfully.'
+Implementing Asset Repair delete & restore
+✅ Element clicked successfully: ('xpath', '//tbody/tr[1]/td[7]/form[1]/button[1]')
+⏳ Waiting for alert to be present...
+✅ Alert found.
+🔘 Accepting the alert...
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='View Deleted Repairs']")
+✅ Element clicked successfully: ('xpath', "//button[normalize-space()='Restore']")
+⏳ Waiting for alert to be present...
+✅ Alert found.
+🔘 Accepting the alert...
+✅ Flash message captured: 'Repair restored successfully.'
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='Back to Asset Repairs']")
+Implementing Asset Repair permanent delete
+✅ Element clicked successfully: ('xpath', '//tbody/tr[1]/td[7]/form[1]/button[1]')
+⏳ Waiting for alert to be present...
+✅ Alert found.
+🔘 Accepting the alert...
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='View Deleted Repairs']")
+✅ Element clicked successfully: ('xpath', "//button[normalize-space()='Delete Permanently']")
+⏳ Waiting for alert to be present...
+✅ Alert found.
+🔘 Accepting the alert...
+✅ Flash message captured: 'Repair permanently deleted.'
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='Back to Asset Repairs']")

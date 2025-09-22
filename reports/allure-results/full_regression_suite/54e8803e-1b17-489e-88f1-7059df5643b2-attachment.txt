@@ -1,0 +1,38 @@
+navigating to faq page
+✅ Element clicked successfully: ('xpath', "//div[@data-i18n='FAQ']")
+implementing create faqs
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='Add FAQ']")
+✅ Successfully entered text: 'How the company culture ?' in element located by ('xpath', "//input[@name='question']")
+✅ Successfully entered text: 'nice' in element located by ('xpath', "//textarea[@name='answer']")
+✅ Successfully entered text: '3' in element located by ('xpath', "//input[@name='sort']")
+✅ Element clicked successfully: ('xpath', "//button[normalize-space()='Submit']")
+✅ Flash message captured: 'FAQ added successfully.'
+implementing edit faqs
+✅ Element clicked successfully: ('xpath', '//tbody/tr[1]/td[6]/a[1]/i[1]')
+✅ Successfully entered text: 'Updated company culture?' in element located by ('xpath', "//input[@name='question']")
+✅ Successfully entered text: 'Very nice' in element located by ('xpath', "//textarea[@name='answer']")
+✅ Successfully entered text: '2' in element located by ('xpath', "//input[@name='sort']")
+✅ Selected by text: 'Active'
+✅ Element clicked successfully: ('xpath', "//button[normalize-space()='Submit']")
+✅ Flash message captured: 'FAQ updated successfully.'
+implementing FAQ delete & restore
+✅ Element clicked successfully: ('xpath', '//tbody/tr[1]/td[6]/form[1]/button[1]/i[1]')
+⏳ Waiting for alert to be present...
+✅ Alert found.
+🔘 Accepting the alert...
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='View Deleted FAQs']")
+✅ Element clicked successfully: ('xpath', "//button[normalize-space()='Restore']")
+✅ Flash message captured: 'FAQ restored successfully.'
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='Back to FAQs']")
+implementing FAQ permanent delete
+✅ Element clicked successfully: ('xpath', '//tbody/tr[1]/td[6]/form[1]/button[1]/i[1]')
+⏳ Waiting for alert to be present...
+✅ Alert found.
+🔘 Accepting the alert...
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='View Deleted FAQs']")
+✅ Element clicked successfully: ('xpath', "//button[normalize-space()='Delete Forever']")
+⏳ Waiting for alert to be present...
+✅ Alert found.
+🔘 Accepting the alert...
+✅ Flash message captured: 'FAQ permanently deleted.'
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='Back to FAQs']")

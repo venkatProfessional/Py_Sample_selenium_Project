@@ -1,0 +1,74 @@
+generate a allure report
+allure generate reports/allure-results -o reports/allure-report --clean
+
+open a allure report
+allure open reports/allure-report
+
+ To Always Keep Your Report Up-to-Date:
+Run your test suite:
+
+python run_tests.py
+Then regenerate Allure report:
+
+allure generate reports/allure-results -o reports/allure-report --clean
+Open it manually via:
+
+bash
+Copy
+Edit
+allure open reports/allure-report
+or just double-click index.html.
+
+
+run BDD
+
+HOW TO RUN BDD TESTS
+
+RUN ALL FEATURE FILES
+
+Command: behave
+
+Runs every feature file in the "features" folder.
+
+RUN A SPECIFIC FEATURE FILE
+
+Command: behave features/employee_creation.feature
+
+Runs only the given feature file.
+
+RUN A SPECIFIC SCENARIO BY NAME
+
+Command: behave --name "Create random employees using Faker"
+
+Runs the scenario with the exact name.
+
+Useful when you have many scenarios in the same feature file.
+
+RUN SCENARIOS BY TAG
+
+Example Tags in Feature File:
+@excel
+Scenario: Create multiple employees from Excel
+...
+@faker
+Scenario: Create random employees using Faker
+
+Command to run only faker scenario: behave --tags=@faker
+
+Command to run only excel scenario: behave --tags=@excel
+
+Command to run both: behave --tags="@faker or @excel"
+
+RUN A SCENARIO BY LINE NUMBER
+
+Command: behave features/employee_creation.feature:10
+
+Runs the scenario which starts at or after line 10.
+
+RUN WITH REPORTING (OPTIONAL)
+
+If using Allure:
+behave -f allure_behave.formatter:AllureFormatter -o reports/allure
+allure serve reports/allure
+
+Opens a nice UI report after execution.

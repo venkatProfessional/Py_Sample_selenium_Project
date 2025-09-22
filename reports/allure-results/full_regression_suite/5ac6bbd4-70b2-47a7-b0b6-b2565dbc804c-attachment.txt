@@ -1,0 +1,36 @@
+✅ Element clicked successfully: ('xpath', "//div[@data-i18n='Assets']")
+✅ Element clicked successfully: ('xpath', "//div[@data-i18n='Asset Categories']")
+Creating new asset category
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='Add Asset Category']")
+✅ Successfully entered text: 'Laptops-1026' in element located by ('xpath', "//input[@name='name']")
+✅ Successfully entered text: 'Category for Laptops-1026' in element located by ('xpath', "//textarea[@name='description']")
+✅ Element clicked successfully: ('xpath', "//button[normalize-space()='Save']")
+✅ Flash message captured: 'Category created successfully.'
+Editing asset category
+✅ Element clicked successfully: ('xpath', '//tbody/tr[1]/td[5]/a[1]/i[1]')
+✅ Successfully entered text: 'Laptops-Updated-1027' in element located by ('xpath', "//input[@name='name']")
+✅ Successfully entered text: 'Updated description for Laptops-Updated-1027' in element located by ('xpath', "//textarea[@name='description']")
+✅ Element clicked successfully: ('xpath', "//span[normalize-space()='Submit']")
+✅ Flash message captured: 'Category updated successfully.'
+Implementing asset category delete & restore
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='View Deleted Categories']")
+No deleted categories found. Deleting one category first...
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='Back']")
+✅ Element clicked successfully: ('xpath', '//tbody/tr[1]/td[5]/form[1]/button[1]/i[1]')
+⏳ Waiting for alert to be present...
+✅ Alert found.
+🔘 Accepting the alert...
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='View Deleted Categories']")
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='Restore']")
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='Back']")
+Implementing asset category permanent delete
+✅ Element clicked successfully: ('xpath', '//tbody/tr[1]/td[5]/form[1]/button[1]/i[1]')
+⏳ Waiting for alert to be present...
+✅ Alert found.
+🔘 Accepting the alert...
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='View Deleted Categories']")
+✅ Element clicked successfully: ('xpath', "//button[normalize-space()='Delete Permanently']")
+⏳ Waiting for alert to be present...
+✅ Alert found.
+🔘 Accepting the alert...
+✅ Element clicked successfully: ('xpath', "//a[normalize-space()='Back']")

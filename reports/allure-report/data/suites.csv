@@ -1,0 +1,30 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"
+        Test case to verify validation messages when submitting the Designation form without entering any data.
+        ","126722","Blank Submit Validation with Multiple Edits","tests","2025-07-30","passed","2025-07-30","TestDesignationValidation","test_DR_Designation_page","",""
+"","18","test_dashboard_title","tests","2025-07-30","passed","2025-07-30","","test_sample","",""
+"","76746","test_asset_management","tests","2025-09-12","passed","2025-09-12","TestAssetManagement","test_asset_management","",""
+"
+        ✅ Verify navigation to the 'Employee Of Month' section
+        ","0","test_navigate_to_employee_of_month","","2025-08-18","skipped","2025-08-18","","","",""
+"","58982","test_asset_category","tests","2025-09-12","passed","2025-09-12","TestAssetManagement","test_asset_management","",""
+"","10659","test_navigate_to_task_maintenance_page","tests","2025-08-18","broken","2025-08-18","TestTaskMaintenance","test_TaskMaintenance","",""
+"","12903","test_attendance_maintenance","tests","2025-08-18","passed","2025-08-18","TestAttendanceMaintenance","test_attendanceMaintanence","",""
+"","0","test_navigating_to_email_templates","tests","2025-08-18","broken","2025-08-18","TestEmailTemplatePage","test_email_template_page","",""
+"","81440","test_valid_assignment_permissions","","2025-08-18","passed","2025-08-18","","","",""
+"","83074","test_asset_repair","tests","2025-09-12","passed","2025-09-12","TestAssetManagement","test_asset_management","",""
+"","5331","Blank Submit Validation with Multiple Edits","tests","2025-08-18","broken","2025-08-18","TestDesignationRolesValidation","test_DR_RolesPage","",""
+"","6868","test_valid_assignment_permissions","tests","2025-08-18","passed","2025-08-18","TestAssignmentPermission","test_DR_AssignmentpermissionPage","",""
+"","0","test_dashboard_title","","2025-07-25","skipped","2025-07-25","","","",""
+"","574","test_navigate_to_project_maintenance","tests","2025-08-18","broken","2025-08-18","TestProjectMaintenance","test_ProjectMaintenance","",""
+"","13674","test_navigate_to_advance","tests","2025-08-18","passed","2025-08-18","TestAdvanceMaintanencePage","test_advanceMaintanence","",""
+"","36630","test_FAQ_page","tests","2025-09-12","passed","2025-09-12","TestFAQCreation","test_faq_page","",""
+"
+        Test case to verify validation messages when submitting the Designation form without entering any data.
+        ","143751","Blank Submit Validation with Multiple Edits","","2025-08-18","passed","2025-08-18","","","",""
+"","41187","implementing employee type history","tests","2025-07-30","passed","2025-07-30","TestEmployeeTypeHistory","test_employee_type_history","",""
+"
+This test verifies that a user can apply various filters on the HR Dashboard 
+(Datewise, Monthly, HR, Employee, Today) and that all dashboard cards navigate correctly.
+","14474","Smoke Test - Datewise Filter and Dashboard Card Navigation","tests","2025-08-18","broken","2025-08-18","","test_dashboard","",""
+"","32880","test_employee_creation","tests","2025-07-30","failed","2025-07-30","TestEmployeeCreation","test_employeeCreation","",""
